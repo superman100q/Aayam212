@@ -1,59 +1,77 @@
-.body{
-    background-color: rgb(61, 134, 41);
-
-}
-.image{ 
-    width: 100%;
-    height: auto;     
-    max-height: 400px;  
-    object-fit: cover; 
-
-   
-}
-.box{
-    background-color: lightgray;
-    padding: 20px;
-    margin: 10px;
-    border-radius: 20px;
-    
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: #121212;
+}
 
+.calculator {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  width: 300px;
+}
 
+#display {
+  width: 100%;
+  height: 60px;
+  background: #2b2b2b;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  font-size: 28px;
+  text-align: right;
+}
 
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
 
-.nav a1{
-    color: black;
-    text-align:center;
+button {
+  height: 55px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #333333;
+  color: #ffffff;
+  transition: background 0.15s;
+}
 
-   
+button:hover {
+  background: #444444;
 }
-.nav a1:hover{
-    background-color: lightgray;
-    padding: 5px;
-    border-radius: 20px;
+
+.operator {
+  background: #ff9500;
+  color: #ffffff;
 }
-.nav a2{
-    color: black;
-    text-align: center;
-   
+
+.operator:hover {
+  background: #e08600;
 }
-.nav a2:hover{
-    background-color: lightgray;
-    padding: 5px;
-    border-radius: 20px;
+
+.clear {
+  background: #a5a5a5;
+  color: #000000;
 }
-.nav a3{
-    color: black;
-    text-align: center;
-   
+
+.clear:hover {
+  background: #8e8e8e;
 }
-.nav a3:hover{
-    background-color: lightgray;
-    padding: 5px;
-    border-radius: 20px;
-}
-.img{
-    background: size 20px;
-    border-radius: 20px;
+
+.zero {
+  grid-column: span 2;
 }
